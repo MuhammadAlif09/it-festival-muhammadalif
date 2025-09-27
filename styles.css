@@ -1,0 +1,178 @@
+body {
+    background-color: #ffffff;
+    color: #000000;
+    scroll-behavior: smooth;
+    height: 500px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* button */
+.btn-utama {
+    background-color: #119DA4;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    padding: 7px 15px;
+    transition: all;
+}
+
+
+.btn-utama:hover {
+    color: white;
+    background-color: #0E7C82;
+    box-shadow: 0 10px 10px rgba(12, 169, 143, 0.2);
+    transform: scale(1.1);
+    transition: all 300ms ease;
+}
+/* button end */
+
+/* navbar */
+.navbar {
+    background-color: white;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.108);
+    position: sticky;
+    top: 0;
+}
+
+
+.navbar-brand img {
+    width: 70%;
+}
+
+.nav-link:hover {
+    color: #119DA4;
+    font-weight: 500;
+    font-size: 18px;
+    /* border-bottom: tebal gaya color */
+    border-bottom: 2px solid #119DA4;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav {
+    margin-left: auto;
+}
+/* navbar end */
+
+/* GAMBAR DI KANAN */
+.tol img {
+    width: 100%;
+    height: auto;
+}
+/* END */
+
+/* text link */
+.text-link {
+    color: #119DA4;
+    font-weight: 400;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.text-link:hover {
+    color: #0E7C82;
+    
+}
+/* text link end */
+
+#hero h1 {
+    font-size: 60px;
+}
+
+#hero {
+    padding: 50px 0;
+}
+
+#layanan {
+    padding: 50px 0;
+    background-color: #FFFFFF;
+}
+
+#layanan h4 {
+    padding: 5px;
+}
+
+#layanan .card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+#layanan .card-title {
+    color: white;
+    position: absolute;
+    bottom: 10px;
+}
+
+#layanan .card:hover {
+    color: white;
+    background-color: #0E7C82;
+    box-shadow: 0 10px 10px rgba(12, 169, 143, 0.2);
+    transform: scale(1.1);
+    transition: all 300ms ease;
+}
+
+/* profil */
+#profil {
+    padding: 20px;
+    margin-top: 15px;
+}
+
+#profil img {
+    width: 100%;
+    height: auto;
+}
+
+#profil h1 {
+    font-size: 60px;
+}
+
+#profil span {
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
+
+#profil p {
+    width: 90%;
+}
+/* profil */
+/* portfolio */
+#portfolio {
+    margin-top: 100px;
+}
+#portfolio .card {
+    border: none;
+    text-align: center;
+}
+
+/* cta */
+#cta {
+    text-align: center;
+    margin-top: 120px;
+}
+
+#cta .bg {
+    background-image: url(./assets/bg-cta.png);
+    background-size: cover;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+
+}
+
+/* footer */
+#footer {
+    background-color: #119DA4;
+    color: white;
+    padding: 30px;
+    margin-top: 50px;
+    text-align: center;
+}
+

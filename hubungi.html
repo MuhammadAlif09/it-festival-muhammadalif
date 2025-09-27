@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div id="contact" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <a class="text-link" href="./index.html"> < Kembali ke Beranda</a>
+                    <div class="card border -0 shadow-sm text-center">
+                        <div class="card-body">
+                            <img src="./assets/logo.png" alt="" width="30%">
+                        </div>
+                </div>
+                <h2 class="text-center my-3">
+                    Ayo Mulai Kerjasama Bareng Kami! 
+                </h2>
+                <form id="collabform">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Nama</label>
+                        <input type="text" placeholder="Masukkan nama kamu" class="form-control" id="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="text" placeholder="Masukkan email aktif" class="form-control" id="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Pesan</label>
+                        <textarea class="form-control" rows="4" placeholder="Ceritakan kebutuhanmu di sini..." id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-utama w-100">Kirim Pesan</button>
+                </form>
+                <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+                <script>
+                    document.getElementById("collabform").addEventListener("submit", function(event) {
+                        event.preventDefault();
+
+                        var name = document.getElementById("name").value;
+                        var email = document.getElementById("email").value;
+                        var message = document.getElementById("message").value;
+
+                        Swal.fire({
+                            title: "Terima Kasih, " + name + "!",
+                            text: "Berhasil kirim pesan, kami akan segera menghubungi kamu " + email + ".",
+                            icon: "success",
+                            confirmButtonText: "Oke siap!"
+                        });
+
+                        document.getElementById("collabform").reset();
+                    });
+                </script>
+            </div>
+        </div>
+    </div>
+  </body>
+</html>
